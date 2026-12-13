@@ -1,0 +1,10 @@
+# Compiled Java classes
+*.class
+
+# JUnit standalone jar (re-download instead of committing)
+junit-platform-console-standalone-1.14.3.jar
+
+# IDE / OS noise
+.vscode/
+*.swp
+.DS_Store
